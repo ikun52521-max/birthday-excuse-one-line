@@ -3,11 +3,12 @@
 
 import os
 
-LINE = (
-    "I remembered at 11:58 p.m., panicked, and typed HAPPY BIRTHDAY into "
-    "my calculator app — it just said 0, which honestly felt like a "
+SETUP = "With two minutes left, I typed HAPPY BIRTHDAY into my calculator; "
+PUNCHLINE = (
+    "it returned 0 — less a math error than a brutally accurate "
     "review of me as a friend."
 )
+LINE = SETUP + PUNCHLINE
 
 
 def main() -> None:
